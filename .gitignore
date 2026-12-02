@@ -1,0 +1,12 @@
+# build output
+build/
+*.o
+*.elf
+*.ELF
+*.self
+*.pkg
+ps4build/stage/
+ps3build/*.pkg
+# os junk
+.DS_Store
+Thumbs.db
