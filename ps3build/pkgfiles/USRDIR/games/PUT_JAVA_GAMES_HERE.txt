@@ -1,0 +1,5 @@
+Put Java games here (.jar .jad .zip, and covers .png/.jpg with the same name).
+When M7L JAVA starts, it moves them to /dev_hdd0/gamejava.
+
+ضع ألعاب جافا هنا (.jar .jad .zip والأغلفة .png/.jpg بنفس الاسم).
+عند فتح M7L JAVA تنتقل تلقائياً إلى /dev_hdd0/gamejava
